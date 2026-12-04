@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e356-superorganism-name-2026-11-26": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e356-superorganism-name-2026-11-26/",
+   "decision_id": "fd_2d9c4e17ff004ed6890511bb",
+   "ip_flagged": 0,
+   "merkle_root": "15b8a1797ffdc6a2dbbeb3fc7c59f910dbfa47b200f6f191d567f6d8bd450911",
+   "seal_label": "OMEGA-000000370",
+   "seal_number": 370,
+   "sealed_at": "2026-11-26T12:48:34Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e356_offline.py: exit 0 \u00b7 36/36 checks passed"
+  }
+ }
+}

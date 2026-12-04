@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e356-superorganism-name-2026-11-26",
+  "seal": "OMEGA-000000370",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T12:48:34Z",
+  "sealed_merkle_root": "15b8a1797ffdc6a2dbbeb3fc7c59f910dbfa47b200f6f191d567f6d8bd450911",
+  "root_matches": true,
+  "study_verdict": "SUPERORGANISM_NAME_SUPPORTED"
+ }
+]
